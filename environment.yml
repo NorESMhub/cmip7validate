@@ -30,5 +30,5 @@ dependencies:
   - yq=4.4.5
   - pip:
     - esgf-qa
-    - -e .
+    - .
 prefix: /nird/datalake/NS16000B/cmip7validate-env
