@@ -3,7 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
-packages = ["cmip7validate"]
+packages = ["cmip7validate", "cmip7validate.utils"]
+#[tool.setuptools.packages.find]
+#include = ["cmip7validate*"]
 
 [project]
 name = "cmip7validate"
